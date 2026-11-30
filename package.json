@@ -1,0 +1,20 @@
+{
+  "name": "cine-api",
+  "version": "1.0.0",
+  "description": "API REST para Evaluación 03 PROGRAMACIÓN WEB SERVICE",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Juan Carlos Estay Lagos",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "cors": "2.8.5",
+    "express": "5.1.0",
+    "mongodb": "6.20.0"
+  }
+}
